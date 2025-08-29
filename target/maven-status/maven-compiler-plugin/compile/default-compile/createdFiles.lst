@@ -1,0 +1,6 @@
+crud\StudentDao.class
+crud\StudentServlet.class
+com\scs\servlet\JakartaRestConfiguration.class
+crud\HibernateUtill.class
+crud\Student.class
+com\scs\servlet\resources\JakartaEE10Resource.class
